@@ -54,7 +54,7 @@ sudo pacman -S python tk xorriso
 ### 2. Clone & Run
 
 ```bash
-git clone https://github.com
+git clone https://github.com/QMDEV000/PyUltraISO.git
 cd PyUltraISO
 chmod +x pyultraiso.py
 ./pyultraiso.py
@@ -92,10 +92,6 @@ sudo apt update
 sudo apt install python3 python3-tk xorriso
 ```
 
-**페도라 (Fedora):**
-```bash
-sudo dnf install python3 python3-tkinter xorriso
-```
 
 **아치 리눅스 (Arch Linux):**
 ```bash
