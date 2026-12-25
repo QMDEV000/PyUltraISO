@@ -46,7 +46,7 @@ sudo apt install python3 python3-tk xorriso
 sudo pacman -S python tk xorriso
 ```
 
-### 2. Clone & Run
+### 2. Clone & Install
 
 ```bash
 git clone https://github.com/QMDEV000/PyUltraISO.git
@@ -93,7 +93,7 @@ sudo apt install python3 python3-tk xorriso
 sudo pacman -S python tk xorriso
 ```
 
-### 2. 저장소 복제 및 실행
+### 2. 저장소 복제 및 설치
 
 ```bash
 git clone https://github.com/QMDEV000/PyUltraISO.git
