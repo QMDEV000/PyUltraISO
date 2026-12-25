@@ -3,7 +3,6 @@
 **A lightweight, boot-preserving GUI ISO image editor for Linux.**  
 **리눅스를 위한 가볍고 부팅 무결성을 보존하는 GUI ISO 이미지 편집기입니다.**
 
-[English](#english) | [한국어](#한국어)
 
 ---
 
