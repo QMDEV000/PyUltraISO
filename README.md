@@ -106,7 +106,7 @@ sudo pacman -S python tk xorriso
 ### 2. 저장소 복제 및 실행
 
 ```bash
-git clone https://github.com
+git clone https://github.com/QMDEV000/PyUltraISO.git
 cd PyUltraISO
 chmod +x pyultraiso.py
 ./pyultraiso.py
