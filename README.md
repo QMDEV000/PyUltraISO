@@ -39,11 +39,6 @@ Most GUI ISO editors on Linux (such as ISO Master or AcetoneISO) strip out **El 
 ```bash
 sudo apt update
 sudo apt install python3 python3-tk xorriso
-
-
-**Fedora:**
-```bash
-sudo dnf install python3 python3-tkinter xorriso
 ```
 
 **Arch Linux:**
