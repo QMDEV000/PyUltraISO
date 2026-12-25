@@ -51,8 +51,8 @@ sudo pacman -S python tk xorriso
 ```bash
 git clone https://github.com/QMDEV000/PyUltraISO.git
 cd PyUltraISO
-chmod +x pyultraiso.py
-./pyultraiso.py
+chmod +x ./install.sh
+./install.sh
 ```
 
 ---
@@ -98,8 +98,8 @@ sudo pacman -S python tk xorriso
 ```bash
 git clone https://github.com/QMDEV000/PyUltraISO.git
 cd PyUltraISO
-chmod +x pyultraiso.py
-./pyultraiso.py
+chmod +x ./install.sh
+./install.sh
 ```
 
 ## 📄 License
